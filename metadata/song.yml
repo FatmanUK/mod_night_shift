@@ -32,7 +32,7 @@ instruments:
     source: 'st01'
     name: 'ST-01/BassDrum3'
     finetune: 0
-    volume: 0x2a
+    volume: 0x3a
   - id: 0x02
     source: 'st01'
     name: 'ST-01/Snare4'
