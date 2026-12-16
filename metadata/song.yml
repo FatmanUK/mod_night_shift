@@ -64,5 +64,10 @@ instruments:
     name: 'ST-02/Cowbell2'
     finetune: 0
     volume: 0x18
+  - id: 0x09
+    source: 'st02'
+    name: 'ST-02/GlassMute'
+    finetune: 0
+    volume: 0x18
 ...
 # vim: set filetype=yaml
